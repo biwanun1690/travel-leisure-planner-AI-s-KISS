@@ -2,9 +2,6 @@
 """
 Агент-Логист для мультиагентного планировщика путешествий.
 
-Основа: агент LogistAgent и контракты из файла «агенты (2).ipynb».
-Стиль: Pydantic + Cloud.ru/Qwen + run_safe(), как в коде сокомандников.
-
 Метрики:
 1. Temporal Feasibility
 2. Hard Constraint Satisfaction Rate
